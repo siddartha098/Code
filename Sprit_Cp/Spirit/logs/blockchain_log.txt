@@ -1,0 +1,187 @@
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 20, 'decision': 'MEDIUM', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:07:12.522384'}
+Hash: 91e615198125c36e78ad8a6f76df2e3b83f3e2ce259b38e41eac4aa4fabeb071
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 20, 'decision': 'MEDIUM', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:11:24.434755'}
+Hash: 45242ef8f3aa9968a50350664f9ca3510d489558f0e9731fd3d82b437bef1d63
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 20, 'decision': 'MEDIUM', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:17:23.780548'}
+Hash: 0a90a50a4e1533c159b18a60233efe9155914f008d4aa986c03c0f2c7b2be124
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 20, 'decision': 'MEDIUM', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:45:57.066347'}
+Hash: db3010bea5f50e872bee2b0778579c26ac24d0336fd5b394e0c60b7f0cf884ff
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 20, 'decision': 'MEDIUM', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:46:37.717972'}
+Hash: 2e58e9ed10500bc1730513f4813dc2b2356ae6debc69346900158e7b20c14e14
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 80, 'decision': 'BLOCK', 'result': False, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:47:06.323738'}
+Hash: 5d483064748c5ec7e1d92c735a126cc6a5165fad375d081c47891aabc49bca8c
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'risk': 50, 'decision': 'HIGH', 'result': True, 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'time': '2026-04-10 11:49:00.315231'}
+Hash: 0b368fbab30672fa6c8d1770b00e709c125a01aad8cd540e4fdea45f9b7b33e7
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 12:07:15.992836', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': False, 'new_location': False, 'risk_score': 20, 'decision': 'MEDIUM', 'devices_selected': ['Sidda_Router', 'Sidda_WorkPC', 'Sidda_Phone', 'Sidda_iPad', 'Sidda_SmartWatch', 'Sidda_TV'], 'threshold': 4, 'devices_passed': 4, 'devices_failed': 0, 'avg_auth_time_ms': 48.52, 'total_auth_time_ms': 345.3, 'shamir_time_ms': 0.05, 'result': True}
+Hash: a735d48719ffb7f61921d078da96acb49b0d20bf171fd5bc564f989c8a92127a
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 12:09:58.908340', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': False, 'new_location': False, 'risk_score': 20, 'decision': 'MEDIUM', 'devices_selected': ['Sidda_TV', 'Sidda_iPad', 'Sidda_Tablet', 'Sidda_SmartWatch', 'Sidda_RaspberryPi', 'Sidda_Router'], 'threshold': 4, 'devices_passed': 4, 'devices_failed': 0, 'avg_auth_time_ms': 48.07, 'total_auth_time_ms': 332.33, 'shamir_time_ms': 0.07, 'result': True}
+Hash: ec6c3acf5efb10cb2190a96124c58e51280a278f1d8c534ddb4a435676d85001
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 12:11:43.738507', 'location': 'Hyderabad', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': True, 'new_location': False, 'risk_score': 50, 'decision': 'HIGH', 'devices_selected': ['Sidda_TV', 'Sidda_Tablet', 'Sidda_RaspberryPi', 'Sidda_HomePC', 'Sidda_Phone', 'Sidda_Laptop', 'Sidda_SmartWatch', 'Sidda_WorkPC', 'Sidda_Router', 'Sidda_iPad'], 'threshold': 8, 'devices_passed': 8, 'devices_failed': 0, 'avg_auth_time_ms': 46.87, 'total_auth_time_ms': 617.69, 'shamir_time_ms': 0.15, 'result': True}
+Hash: 67b5072ff36fefd5225db58238aa0a983fc998c5c7847acddec43b89116b827e
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 12:21:46.579268', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': True, 'new_location': False, 'risk_score': 50, 'decision': 'HIGH', 'devices_selected': ['Sidda_iPad', 'Sidda_WorkPC', 'Sidda_Tablet', 'Sidda_TV', 'Sidda_Router', 'Sidda_SmartWatch', 'Sidda_RaspberryPi', 'Sidda_Laptop', 'Sidda_Phone', 'Sidda_HomePC'], 'threshold': 8, 'devices_passed': 8, 'devices_failed': 0, 'avg_auth_time_ms': 47.31, 'total_auth_time_ms': 631.57, 'shamir_time_ms': 0.19, 'result': True}
+Hash: aa8f9a4ebb8dde439f0182e30ef7caf2dbc430aa382b27df4a9ebce9c86ac7f2
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 16:58:16.780398', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 1, 'new_device': False, 'new_location': False, 'risk_score': 10, 'decision': 'ALLOW', 'devices_selected': ['Sidda_Laptop', 'Sidda_Phone', 'Sidda_iPad'], 'threshold': 2, 'devices_passed': 0, 'avg_auth_time_ms': 0, 'total_auth_time_ms': 107.16, 'result': True}
+Hash: 08d1e58fd82a48c8c7ae81cb45d4d59a6cd99cd83159da2d4dab5dd2401a0ff7
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 17:01:13.579955', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 0, 'new_device': False, 'new_location': False, 'risk_score': 0, 'decision': 'ALLOW', 'devices_selected': ['Sidda_RaspberryPi', 'Sidda_Phone', 'Sidda_iPad'], 'threshold': 2, 'devices_passed': 1, 'avg_auth_time_ms': 48.34, 'total_auth_time_ms': 107.84, 'result': True}
+Hash: 3402fc356c42e877c3f5afecb0e3cb96c8c832ce86201a31e1e9f47b7b4751a3
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 17:03:32.695534', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 1, 'new_device': True, 'new_location': True, 'risk_score': 70, 'decision': 'HIGH', 'devices_selected': ['Sidda_HomePC', 'Sidda_Laptop', 'Sidda_TV', 'Sidda_iPad', 'Sidda_Router', 'Sidda_WorkPC', 'Sidda_SmartWatch', 'Sidda_Tablet', 'Sidda_Phone', 'Sidda_RaspberryPi'], 'threshold': 8, 'devices_passed': 8, 'avg_auth_time_ms': 48.46, 'total_auth_time_ms': 642.86, 'result': True}
+Hash: cbc6d3b1bf21324d10c83094ce006cfec54f88ee94313661fe1f2fbe7ab3e306
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 17:06:54.997392', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': False, 'new_location': False, 'risk_score': 20, 'decision': 'MEDIUM', 'devices_selected': ['Sidda_HomePC', 'Sidda_TV', 'Sidda_WorkPC', 'Sidda_RaspberryPi', 'Sidda_SmartWatch', 'Sidda_Router'], 'threshold': 4, 'devices_passed': 4, 'avg_auth_time_ms': 47.33, 'total_auth_time_ms': 331.96, 'result': True}
+Hash: 2543111a8dc63e346b22a37cde0960ed7bb0c1cbc0fde6e2db00384197683e7f
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 17:07:59.236273', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': True, 'new_location': True, 'risk_score': 80, 'decision': 'BLOCK', 'devices_selected': [], 'threshold': 0, 'devices_passed': 0, 'avg_auth_time_ms': 0, 'total_auth_time_ms': 0.42, 'result': False}
+Hash: 70d47ce8ff2b49f990a7ee24c44fbfbbfd0687baf3f4d25e398851abe19e84e4
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------
+========================================
+Block 0
+Data: Genesis Block
+Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+Prev Hash: 0
+----------------------------------------
+Block 1
+Data: {'timestamp': '2026-04-10 17:09:41.858782', 'username': 'sidda', 'location': 'Vijayawada', 'device': 'DESKTOP-E2N99RN', 'is_midnight': False, 'failed_attempts': 2, 'new_device': True, 'new_location': False, 'risk_score': 50, 'decision': 'HIGH', 'devices_selected': ['Sidda_Tablet', 'Sidda_RaspberryPi', 'Sidda_HomePC', 'Sidda_Laptop', 'Sidda_Phone', 'Sidda_TV', 'Sidda_SmartWatch', 'Sidda_WorkPC', 'Sidda_iPad', 'Sidda_Router'], 'threshold': 8, 'devices_passed': 8, 'avg_auth_time_ms': 49.06, 'total_auth_time_ms': 660.87, 'result': True}
+Hash: 1988c4aa10d62d69e0dd4d12f4f9b24ea2b2968a7549b6a011edc19a41060bad
+Prev Hash: 8500b59bb5271135cd9bcbf0afd693028d76df3b9c7da58d412b13fc8a8f9394
+----------------------------------------

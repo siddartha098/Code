@@ -1,0 +1,53 @@
+{
+  "siddu": {
+    "failed_attempts": 3,
+    "locked_until": null
+  },
+  "sidda": {
+    "failed_attempts": 3,
+    "locked_until": "2026-04-11 13:31:51"
+  },
+  "djf": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "Siddu": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "sjdd": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "ndms": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "djjdjd": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "djsjs": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "sidhdj": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "sjdjddj": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "djdkd": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "jdkdkd": {
+    "failed_attempts": 1,
+    "locked_until": null
+  },
+  "admin": {
+    "failed_attempts": 1
+  }
+}
